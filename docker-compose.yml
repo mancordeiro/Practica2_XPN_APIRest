@@ -1,0 +1,11 @@
+# Base de datos PostgreSQL del SGT. Arrancar con: docker compose up -d
+services:
+  sgt-db:
+    image: postgres:16
+    container_name: sgt-db
+    environment:
+      POSTGRES_DB: sgt
+      POSTGRES_USER: sgt
+      POSTGRES_PASSWORD: sgt
+    ports:
+      - "5432:5432"
